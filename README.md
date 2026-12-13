@@ -25,8 +25,6 @@
 <br>
 <br>
 <br>
-<br>
-<br>
 <p align="center">
 <img src="assets/what.svg" alt="Badge" height="28">
 </p>
