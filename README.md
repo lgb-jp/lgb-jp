@@ -22,7 +22,7 @@
 <p align="center">
 <img src="assets/what.svg" alt="Badge" height="28">
 </p>
-_**Into oblivion**_ is a project dedicated to diving headfirst into code, leaving no room for bugs or vulnerabilities. It’s about being obsessed with ideas and refining them to perfection.
+_Into oblivion_ is a project dedicated to diving headfirst into code, leaving no room for bugs or vulnerabilities. It’s about being obsessed with ideas and refining them to perfection.
 <img src="assets/div.svg" alt="2" width="900">
 
 <img src="assets/footer.svg" alt="footer" width="1000">
