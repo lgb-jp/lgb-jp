@@ -4,3 +4,10 @@
 
 
 ![CODING RN](https://img.shields.io/badge/CODING-RN-A3E635?style=flat&logo=zed&logoColor=white&labelColor=0D1117)
+
+
+<p>
+  <img src="assets/zed-coding-rn.svg"
+       alt="Zed CODING RN"
+       height="28">
+</p>
