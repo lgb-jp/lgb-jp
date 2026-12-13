@@ -3,16 +3,8 @@
 </p>
 
 
-<p align="center">
+<!-- <p align="center">
 <img src="assets/zed-coding-rn.svg" alt="Zed CODING RN" height="28">
-</p>
+</p> -->
 
 ---
-
-<rect x="100" y="10" width="8" height="20" fill="#A3E635">
-  <animate
-    attributeName="opacity"
-    values="1;0;1"
-    dur="1s"
-    repeatCount="indefinite"/>
-</rect>
