@@ -8,3 +8,6 @@
 </p> -->
 
 ---
+<p align="center">
+<img src="assets/OFFLINE.svg" alt="Zed CODING RN" height="28">
+</p>
