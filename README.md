@@ -9,10 +9,10 @@
 
 ---
 <p align="center">
-<img src="assets/OFFLINE.svg" alt="Zed CODING RN" height="25">
+<img src="assets/OFFLINE.svg" alt="Zed CODING RN" height="45">
 </p>
 
 
 <p align="center">
-<img src="assets/forever-online.svg" alt="Zed CODING RN" height="28">
+<img src="assets/forever-online.svg" alt="Zed CODING RN" height="48">
 </p>
