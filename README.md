@@ -8,3 +8,11 @@
 </p>
 
 ---
+
+<rect x="100" y="10" width="8" height="20" fill="#A3E635">
+  <animate
+    attributeName="opacity"
+    values="1;0;1"
+    dur="1s"
+    repeatCount="indefinite"/>
+</rect>
