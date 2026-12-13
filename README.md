@@ -17,7 +17,9 @@
 <img src="assets/badge.svg" alt="Badge" height="28">
 </p>
 
+<p align="center">
 <img src="assets/header.svg" alt="2" width="900">
+</p>
 
 <br>
 <br>
