@@ -8,9 +8,9 @@
 </p> -->
 
 ---
-<p align="center">
+<!-- <p align="center">
 <img src="assets/OFFLINE.svg" alt="Zed CODING RN" height="45">
-</p>
+</p> -->
 
 
 <p align="center">
