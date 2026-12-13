@@ -14,7 +14,7 @@
 <img src="assets/divider.svg" alt="divider" width="900">
 
 <p align="center">
-<img src="badge.svg" alt="Badge" height="28">
+<img src="assets/badge.svg" alt="Badge" height="28">
 </p>
 
 <img src="assets/header.svg" alt="2" width="900">
