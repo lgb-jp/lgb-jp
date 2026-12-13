@@ -6,3 +6,5 @@
 <p align="center">
 <img src="assets/zed-coding-rn.svg" alt="Zed CODING RN" height="28">
 </p>
+
+---
