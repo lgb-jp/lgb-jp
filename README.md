@@ -14,15 +14,23 @@
 <img src="assets/divider.svg" alt="divider" width="900">
 
 <p align="center">
-<img src="assets/badge.svg" alt="Badge" height="28">
+<img src="badge.svg" alt="Badge" height="28">
 </p>
 
 <img src="assets/header.svg" alt="2" width="900">
 
+<br>
+<br>
+<img src="assets/div2.svg" alt="2" width="900">
+<br>
+<br>
+<br>
+<br>
+<br>
 <p align="center">
 <img src="assets/what.svg" alt="Badge" height="28">
 </p>
-_Into oblivion_ is a project dedicated to diving headfirst into code, leaving no room for bugs or vulnerabilities. It’s about being obsessed with ideas and refining them to perfection.
+_**Into oblivion**_ is a project dedicated to diving headfirst into code, leaving no room for bugs or vulnerabilities. It’s about being obsessed with ideas and refining them to perfection.
 <img src="assets/div.svg" alt="2" width="900">
 
 <img src="assets/footer.svg" alt="footer" width="1000">
