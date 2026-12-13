@@ -14,11 +14,6 @@
 
 
 <p align="center">
-<img src="assets/forever-online.svg" alt="Zed CODING RN" height="48">
-</p>
-
-
-<p align="center">
 <img src="assets/CODINGRN.svg" alt="Zed CODING RN" height="48">
 </p>
 
