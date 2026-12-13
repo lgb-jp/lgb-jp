@@ -9,7 +9,7 @@
 
 ---
 <p align="center">
-<img src="assets/OFFLINE.svg" alt="Zed CODING RN" height="18">
+<img src="assets/OFFLINE.svg" alt="Zed CODING RN" height="25">
 </p>
 
 
