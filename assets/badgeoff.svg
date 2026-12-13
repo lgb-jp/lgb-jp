@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="44" viewBox="0 0 324 44" role="img" aria-label="i&apos;m offline coding rn">
+  <title>i&apos;m offline coding rn</title>
+  <defs><clipPath id="badgeClip"><rect width="324" height="44" rx="0" ry="0"/></clipPath></defs>
+  <g clip-path="url(#badgeClip)">
+    
+    <rect x="0" y="0" width="176.96" height="44" fill="#0d1117"/>
+    <rect x="176.96" y="0" width="146.24" height="44" fill="#ff0000"/>
+    <text x="88.48" y="22" text-anchor="middle" dominant-baseline="central" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="24" font-weight="700">i&apos;m offline</text>
+    <text x="250.08" y="22" text-anchor="middle" dominant-baseline="central" fill="#000000" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="24" font-weight="700">coding rn</text>
+  </g>
+</svg>
