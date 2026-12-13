@@ -1,4 +1,3 @@
-<img src="assets/footer.svg" alt="footer" width="1000">
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Jet+Brains&duration=2000&pause=1000&color=24F700&center=true&vCenter=true&width=435&lines=Don't+think+about+kindness;Don't+worry+about+whether+it's+right;Don't+think%2C+just+do+it" alt="Typing SVG" />
 </p>
@@ -10,8 +9,6 @@
 <p align="center">
 <b>- Le Grand Bleu
 </p>
-
-<img src="assets/divider.svg" alt="divider" width="900">
 
 <p align="center">
 <img src="assets/badge.svg" alt="Badge" height="28">
