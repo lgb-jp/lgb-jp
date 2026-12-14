@@ -40,7 +40,7 @@
 </p>
 
 
-<a href="https://github.io">
+<a href="https://lgb-jpgithub.io/svg-studio">
   <img src="assets/Project1.svg" alt="svgstudio" width="480">
 </a>
 
