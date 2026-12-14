@@ -34,6 +34,11 @@
 <img src="assets/footer.svg" alt="footer" width="1000">
 </p>
 
+# My Projects List
+<p align="center">
+<img src="assets/divider2.svg">
+</p>
+
 <a href="https://lgb-jp.github.io/SVG-Studio/">
   <img src="assets/Project1.svg" alt="svgstudio" width="480">
 </a>
