@@ -37,4 +37,4 @@
 </p>
 
 
-<a href="https://boosty.to/buymeacoffeeplease"><img src="assets/buymeacoffee.svg" alt="support" width="242"></a>
+<a href="https://boosty.to/buymeacoffeeplease"><img src="assets/support.svg" alt="support" width="242"></a>
