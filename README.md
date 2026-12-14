@@ -35,3 +35,6 @@
 <p align="center">
 <img src="assets/footer.svg" alt="footer" width="1000">
 </p>
+
+
+<a href="https://boosty.to/buymeacoffeeplease"><img src="assets/support.svg" alt="support" width="242"></a>
