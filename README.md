@@ -1,5 +1,5 @@
 <p align="center">
-<img src="assets/footer.svg" alt="footer" width="1000">
+<img src="assets/header.svg" alt="2" width="900">
 </p>
 
 <p align="center">
@@ -11,17 +11,15 @@
 </p>
 
 <p align="center">
-  <b>- Le Grand Bleu</b>
+  <b>- Le Grand Bleu -</b>
 </p>
-
-<img src="assets/divider.svg" alt="divider" width="900">
 
 <p align="center">
   <img src="assets/badge.svg" alt="Badge" height="28">
 </p>
-<p align="center">
-<img src="assets/header.svg" alt="2" width="900">
-</p>
+
+<img src="assets/divider.svg" alt="divider" width="900">
+
 <p align="center">
   <img src="assets/what.svg" alt="Badge" height="28">
 </p>
@@ -37,6 +35,6 @@
 </p>
 
 
-<p align="center">
+<p align="right">
 <a href="https://boosty.to/buymeacoffeeplease/donate"><img src="assets/support.svg" alt="support" width="242"></a>
 </p>
