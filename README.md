@@ -34,13 +34,12 @@
 <img src="assets/footer.svg" alt="footer" width="1000">
 </p>
 
-
-<p align="right">
-<a href="https://boosty.to/buymeacoffeeplease/donate"><img src="assets/support.svg" alt="support" width="242"></a>
-</p>
-
-
 <a href="https://lgb-jp.github.io/SVG-Studio/">
   <img src="assets/Project1.svg" alt="svgstudio" width="480">
 </a>
+
+
+<p align="center">
+<a href="https://boosty.to/buymeacoffeeplease/donate"><img src="assets/support.svg" alt="support" width="242"></a>
+</p>
 
