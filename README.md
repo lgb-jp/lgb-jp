@@ -39,12 +39,12 @@
 <img src="assets/divider2.svg">
 </p>
 
-<a href="https://lgb-jp.github.io/SVG-Studio/">
-  <img src="assets/Project1.svg" alt="svgstudio" width="480">
-</a>
-
-<img src="assets/project2.svg" alt="svgstudio" width="480">
-
+<p align="center">
+  <a href="https://lgb-jp.github.io/SVG-Studio/">
+    <img src="assets/Project1.svg" alt="svgstudio" width="420">
+  </a>
+  <img src="assets/project2.svg" alt="svgstudio" width="420">
+</p>
 
 
 <p align="center">
