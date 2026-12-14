@@ -40,4 +40,4 @@
 </p>
 
 
-<img src="assets/Project -card-1.svg" alt="svgstudio" width="640">
+<img src="assets/Project -card-1.svg" alt="svgstudio" width="480">
