@@ -38,5 +38,5 @@
 
 
 <p align="center">
-<a href="https://boosty.to/buymeacoffeeplease"><img src="assets/support.svg" alt="support" width="242"></a>
+<a href="[https://boosty.to/buymeacoffeeplease](https://boosty.to/buymeacoffeeplease/donate)"><img src="assets/support.svg" alt="support" width="242"></a>
 </p>
