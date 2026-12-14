@@ -38,3 +38,6 @@
 <p align="right">
 <a href="https://boosty.to/buymeacoffeeplease/donate"><img src="assets/support.svg" alt="support" width="242"></a>
 </p>
+
+
+<img src="assets/Project -card-1.svg" alt="svgstudio" width="640">
