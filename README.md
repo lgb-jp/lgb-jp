@@ -43,6 +43,9 @@
   <img src="assets/Project1.svg" alt="svgstudio" width="480">
 </a>
 
+<img src="assets/project2.svg" alt="svgstudio" width="480">
+
+
 
 <p align="center">
 <a href="https://boosty.to/buymeacoffeeplease/donate"><img src="assets/support.svg" alt="support" width="242"></a>
