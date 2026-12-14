@@ -41,6 +41,6 @@
 
 
 <a href="https://github.io">
-  <img src="assets/project.svg" alt="svgstudio" width="480">
+  <img src="assets/Project1.svg" alt="svgstudio" width="480">
 </a>
 
